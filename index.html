@@ -12,18 +12,22 @@
     </head>
     <body>
         <div id="top"></div>
+		
+		<!-- christmas snow -->
+		<div id="snowScreen"></div>
+		
+		<!-- page -->
         <div id="menu">
             <img src="assets/logo.png" class="logo">
             <div class="menubutton" id="menubutton0" onclick="changePage(0)">WHO?</div>
-            <div class="menubutton" id="menubutton1" onclick="changePage(1)">LINKS</div>
-            <div class="menubutton" id="menubutton2" onclick="changePage(2)">PROJECTS</div>
-            <div class="menubutton" id="menubutton3" onclick="changePage(3)">HOPPING OUT</div>
+            <div class="menubutton" id="menubutton1" onclick="changePage(1)">PROJECTS</div>
+            <div class="menubutton" id="menubutton2" onclick="changePage(2)">HOPPING OUT</div>
         </div>
         <div class="page" id="page0">
             <center>
             <div class="textDisplayer">
-                <p>hello!</p>
-                <img src="assets/rabbitdud.png" class="bunny" onclick="playTheme()">
+                <p style="font-size: 1.5em;">hello!</p>
+                <img src="assets/rabbitdud.png" class="bunny" id="rabbitdud" onclick="playTheme()">
                 <p>i like games and music, particularly the making part of them</p>
                 <p>i made my first game in late 2016, but i feel like i've only gotten the hang of it way later.</p>
                 <p>
@@ -31,22 +35,16 @@
                     <br>
                     so eventually i discovered
                     <a target="_blank" href="https://www.beepbox.co/#9n31sbk6l00e00t1Uafg0fj07r1i0o432T0v0u00f10u2qw121d03w2h0E0T0v0u00f10u2qw121d03w2h0E0T0v0u00f10u2qw121d03w2h0E0T2v0u02f0qw02d03w1E0b4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4h4p24nFE-174p7ihR4tBBp7b4scnFBZjkXaPhVpaqfZdyXinSFHYoLIR-4M6rbRm2m8mrhO9ypJTKSr5NlJ6p6rLZA809Mqqf78SqfBr88WOBCFYm8QSnSCU_bkSLIx7OMBZCRZ4MPCRY0N65Xq_CcO-tPbLtpCTrshVKwjbsQvsYPbTdcFE-2ebrUzJGqpoLXeCzXC235pILiRdvzyIT1WpmCUf99uVILioiFdKWxyFHYi68SrbM6xdBWKGBYAhFGuhg9V6PNCS2s6FBWyv7pGpsF9u0">beepbox</a>
-                    which was what i used for years.
+                    and used it for years.
                     <br>
                     but since then i've moved to fl studio
                 </p>
-                <p>recently released my puzzle game Hopping Out!! <span onclick="changePage(3)" class="clickableText">check it out!!</span></p>
-                <p style="margin-top:64px;">
-                    <a id="havefun" href="fun/fun.html" style="display: none;">[have fun]</a>
-                </p>
-            </div>
-            </center>
-        </div>
-        <div class="page" id="page1">
-            <center>
-            <div class="textDisplayer">
-                <p>i'm here:</p>
-                <p style="font-size: 0.8em;">
+                <p>recently released a puzzle game, <span onclick="changePage(3)" class="clickableText">check out Hopping Out!!</span></p>
+				
+				<hr>
+				
+                <p style="font-size: 1.5em;">links:</p>
+                <p>
                     <a target="_blank" href="https://www.youtube.com/@KamilFirma">YouTube</a>
                     <br>
                     <a target="_blank" href="https://twitter.com/KamilFirma">Twitter</a>
@@ -56,10 +54,14 @@
                     Email: <span style="font-size: 0.7em;">kamilfirma5 (at) gmail (dot) com</span>
                     <br>
                 </p>
+				
+                <p style="margin-top:64px;">
+                    <a id="havefun" href="fun/fun.html" style="display: none;">[have fun]</a>
+                </p>
             </div>
             </center>
         </div>
-        <div class="page" id="page2">
+        <div class="page" id="page1">
             <p>here are the things i've gotten to work on:</p>
             <center>
             <div class="project">
@@ -74,7 +76,7 @@
                     <span class="projectTitle">Hopping Out</span>
                     <span class="projectDate">(2025-2026)</span>
                     <br>
-                    i made an original puzzle game!! <a target="_blank" href="https://store.steampowered.com/app/4297110/Hopping_Out">out now on Steam</a>!!!
+                    i made an original puzzle game!! <a target="_blank" href="https://store.steampowered.com/app/4297110/Hopping_Out">out on Steam!!</a>
                     <br>
                 </div>
             </div>
@@ -135,10 +137,9 @@
                     <span class="projectTitle">Ultra Custom Night</span>
                     <span class="projectDate">(FNaF fangame) (2020-2024)</span>
                     <br>
-                    <div style="margin-bottom:30px;">i programmed that game with just too many characters</div>
-                    also made the occasional music (mostly in Campaign Mode),
-                    <br>
-                    and even more occasional 3D model
+                    i made that game with just too many characters,
+					<br>
+                    also made occasional music (mostly in Campaign Mode)
                 </div>
             </div>
             <div class="project">
@@ -151,9 +152,9 @@
                 </div>
                 <div class="projectText">
                     <span class="projectTitle">Forsaken AR: Factory Reset</span>
-                    <span class="projectDate">(FNaF fangame) (2022-present)</span>
+                    <span class="projectDate">(FNaF fangame) (2022-2025)</span>
                     <br>
-                    i contributed music for the FNaF AR mod
+                    i contributed music to the FNaF AR mod
                 </div>
             </div>
             <div class="project">
@@ -178,11 +179,9 @@
             <p>..and other things i'm excited to be able to talk about eventually</p>
             </center>
         </div>
-        <div class="page frog" id="page3">
+        <div class="page frog" id="page2">
             <div id="froglogo">
                 <img src="assets/hoppingout/logo.png">
-                <br>
-                <a style="font-family:'DD'; color:#a8e1f9">OUT NOW</a>
             </div>
             <div class="text">
                 <p>
@@ -197,25 +196,25 @@
                     <img class="gifs" src="assets/hoppingout/desc-wallhit.gif">
                     <img class="gifs" src="assets/hoppingout/desc-beachcrab.gif">
                     <p>Solve 200 puzzle levels across 7 worlds to help Frog move out of the busy swamp and live a calm life in the city!</p>
-                    <p style="color:#86b1ed; font-size:36px; margin-bottom:-20px;">Features:</p>
-                    <p>
-                        ▪ Hop two tiles, or bump into solid walls to stop yourself mid-jump.
-                        <br>
-                        ▪ Play around with many elements such as deadly bees, bouncy mushrooms, or fly-luring skunks.
-                        <br>
-                        ▪ Test your puzzle-solving in difficult bonus levels.
-                        <br>
-                        ▪ Explore a level select map with integrated puzzles and split paths.
-                        <br>
-                        ▪ Collect and mix-and-match cosmetics in the wardrobe.
-                    </p>
 					
-					GET SOUNDTRACK:
+                    <p style="color:#86b1ed; font-size:36px; margin-bottom:-20px;">Features:</p>
+					<p>
+						▪ Hop two tiles, or bump into solid walls to stop yourself mid-jump.
+						<br>
+						▪ Play around with many elements such as deadly bees, bouncy mushrooms, or fly-luring skunks.
+						<br>
+						▪ Test your puzzle-solving in difficult bonus levels.
+						<br>
+						▪ Explore a level select map with integrated puzzles and split paths.
+						<br>
+						▪ Collect and mix-and-match cosmetics in the wardrobe.
+					</p>
+					
+					SOUNDTRACK:
+					<br>
 					<a class="frogbutton" target='_blank' href='https://store.steampowered.com/app/4453850/Hopping_Out_Soundtrack/'>Steam</a>
 					<a class="frogbutton" target='_blank' href='https://kamilfirma.bandcamp.com/album/hopping-out-soundtrack'>Bandcamp</a>
-					<div style='margin-bottom:30px;'></div>
-                    <a class="frogbutton" href='hoppingout_updates'>VIEW UPDATES</a>
-                    <a class="frogbutton" href='https://drive.google.com/drive/folders/1fsPmLaIXpEZw-9sw5AP-lc4y-egnQGEU?usp=sharing'>PRESS KIT</a>
+					<a class="frogbutton" target='_blank' href='https://www.youtube.com/watch?v=vBOW9eYYLE0'>YouTube</a>
                 </div>
             </div>
 			<div style='height:64px'>
@@ -234,16 +233,14 @@
         <script>
             time = 0;
             page = 0;
-            page_count = 4;
+            page_count = 3;
             titles = [
-                "my website!!",
-                "my website!! - Links",
-                "my website!! - Projects",
+                "kamilfirma website!!",
+                "kamilfirma website!! - Projects",
                 "Hopping Out",
             ];
             anchors = [
                 "#who",
-                "#links",
                 "#projects",
                 "#hoppingout",
             ];
@@ -251,6 +248,9 @@
             function playSound(sound){
                 new Audio(sound).play();
             }
+			function rng(min, max){
+				return Math.round(Math.random() * (max - min) + min);
+			}
             function changePage(pageid){
                 page = pageid;
                 for(i=0; i<page_count; i++){
@@ -284,7 +284,6 @@
                 }else{
                     history.pushState("", document.title, window.location.pathname + window.location.search);
                 }
-                console.log(window.location);
             }
             function changeFavicon(){
                 if( page==3 ){
@@ -342,6 +341,65 @@
 
             changePage( getAnchoredPage() );
             frame();
+			
+			//christmas
+			function load_christmas(){
+				document.getElementById("rabbitdud").src = "assets/christmas/rabbitdud_christmas.png";
+				themeAudio = new Audio("assets/christmas/theme_christmas.mp3");
+				
+				let link = document.createElement('link');
+				link.rel = 'stylesheet';
+				link.type = 'text/css';
+				link.href = 'style_christmas.css';
+				document.getElementsByTagName('HEAD')[0].appendChild(link);
+				
+				begin_snow();
+			}
+			
+			snow_amt = 30;
+			snow_data = [];
+			function begin_snow(){
+				var snow_screen = document.getElementById("snowScreen");
+				to_add = "";
+				for(i=0; i<snow_amt; i++){
+					to_add += "<img id='snowflake"+i+"' class='snowflake' src='assets/christmas/snowflake.gif'>";
+					snow_data.push({
+						x: rng(0, 100),
+						y: rng(-100, 100),
+						y_spd: rng(15, 50),
+						siner_offset: rng(0, 100),
+						siner_spd: rng(1, 100),
+						siner_range: rng(5, 20),
+					});
+				}
+				snow_screen.innerHTML = to_add;
+				animate_snow();
+			}
+			function animate_snow(){
+				setTimeout(animate_snow, 33);
+				for(i=0; i<snow_amt; i++){
+					mysnow = document.getElementById("snowflake"+i).style;
+					mydata = snow_data[i];
+					
+					xoffset = Math.sin((time + mydata.siner_offset)*(mydata.siner_spd*0.0001)) * mydata.siner_range;
+					mydata.y += mydata.y_spd*0.01;
+					if(mydata.y>=100){
+						mydata.x = rng(0, 100);
+						mydata.y = -30;
+					}
+					
+					mysnow.left = (mydata.x + xoffset) + "%";
+					mysnow.top = mydata.y + "%";
+				}
+				if( page==2 ){
+					document.getElementById("snowScreen").style.visible = false;
+				}
+			}
+			
+			var curdate = new Date();
+			if( curdate.getMonth()+1==12 && curdate.getDate()>=12 ){
+				load_christmas();
+			}
         </script>
     </body>
 </html>

@@ -5,6 +5,7 @@ body {
     font-size: 1.5em;
     overflow-y: scroll;
     background-image: url("assets/space.gif");
+	margin: 0px;
 }
 img {
     image-rendering: pixelated;
@@ -63,18 +64,15 @@ p, .projectText {
     padding: 8px;
     margin: 8px;
     text-align: center;
-    background: #332573;
-    background: linear-gradient(0deg,rgba(51, 37, 115, 1) 0%, rgba(118, 58, 140, 1) 100%);
+    background: linear-gradient(#763a8c, #332573);
 }
 .menubutton:hover {
     cursor: pointer;
-    background: #b6aaf2;
-    background: linear-gradient(0deg, rgba(182, 170, 242, 1) 0%, rgba(177, 41, 227, 1) 100%);
+    background: linear-gradient(#b129e3, #b6aaf2);
     color: black;
 }
 .highlight {
-    background: #f2f2aa;
-    background: linear-gradient(0deg, rgba(242, 242, 170, 1) 0%, rgba(199, 41, 227, 1) 100%);
+    background: linear-gradient(#c729e3, #f2f2aa);
     color: black;
 }
 .page {
@@ -86,6 +84,9 @@ p, .projectText {
     background-attachment: fixed;
     border: 1px white solid;
     max-width: 800px;
+	padding-left: 50px;
+	padding-right: 50px;
+	font-size: 0.8em;
 }
 @keyframes floatBunny {
     0%   {left: -10px;}
@@ -100,26 +101,20 @@ p, .projectText {
     cursor: pointer;
 }
 
-@property --projectGradient1 {
-  syntax: '<color>';
-  initial-value: #190f2e;
-  inherits: false;
-}
 .project {
     text-align: left;
     font-size: 0.7em;
     max-width: 80%;
     border: 2px white solid;
     padding: 10px;
-    background: linear-gradient(0deg, var(--projectGradient1) 0%, #3a1e3f 100%);
-    transition: --projectGradient1 0.1s;
+    background: linear-gradient(#3a1e3f, #190f2e);
     
     margin-bottom: 8px;
     display: flex;
     flex-wrap: wrap;
 }
 .project:hover {
-    --projectGradient1: #2c1561;
+    background: linear-gradient(#3a1e3f, #2c1561);
 }
 
 .projectLeft {
@@ -148,8 +143,7 @@ p, .projectText {
     text-align: center;
     font-size: 0.8em;
     height: 15px;
-    background: #332573;
-    background: linear-gradient(0deg,rgba(51, 37, 115, 1) 0%, rgba(118, 58, 140, 1) 100%);
+    background: linear-gradient(#3a1e3f, #190f2e);
 }
 .projectLink:link {
     color: white;
@@ -160,8 +154,7 @@ p, .projectText {
 }
 .projectLink:hover {
     cursor: pointer;
-    background: #b6aaf2;
-    background: linear-gradient(0deg, rgba(182, 170, 242, 1) 0%, rgba(177, 41, 227, 1) 100%);
+    background: linear-gradient(#b129e3, #b6aaf2);
     color: black;
 }
 .projectText {
@@ -180,4 +173,20 @@ p, .projectText {
     font-size: 0.8em;
     color: #e4e4e4;
     font-style: italic;
+}
+
+#snowScreen {
+	pointer-events: none;
+	position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 3;
+	width: 100%;
+	height: 100%;
+	overflow: clip;
+}
+.snowflake {
+	position: absolute;
+	width: 15px;
+	opacity: 50%;
 }

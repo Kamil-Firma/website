@@ -1,0 +1,34 @@
+body {
+    background-image: url("assets/christmas/stars.gif");
+}
+
+.logo {
+	filter: hue-rotate(200deg);
+}
+
+#menu {
+	border-bottom: 10px solid transparent;
+	border-image: url(assets/christmas/border.gif) 30 round;
+    image-rendering: pixelated;
+}
+
+.menubutton {
+    background: linear-gradient(#619344, #3b5b29);
+}
+.menubutton:hover {
+    background: linear-gradient(#bd0000, #ff2b2b);
+}
+.highlight {
+    background: linear-gradient(#b7b7b7, #dadada);
+}
+
+.textDisplayer {
+    border: 2px #3cff3c dashed;
+}
+
+.project {
+    background: linear-gradient(#2c2c79, #242443);
+}
+.project:hover {
+    background: linear-gradient(#2c2c79, #113d94);
+}
