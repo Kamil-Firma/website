@@ -392,7 +392,9 @@
 					mysnow.top = mydata.y + "%";
 				}
 				if( page==2 ){
-					document.getElementById("snowScreen").style.visible = false;
+					document.getElementById("snowScreen").style.display = "none";
+				}else{
+					document.getElementById("snowScreen").style.display = "block";
 				}
 			}
 			
